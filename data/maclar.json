@@ -1,0 +1,79 @@
+{
+ "2026-turkcell-super-kupa-yari-final-trabzonspor-fenerbahce@fb-takvim": {
+  "ev": "Trabzonspor",
+  "deplasman": "Fenerbahçe",
+  "baslangic": "2027-01-05T20:30",
+  "organizasyon": "Turkcell Süper Kupa",
+  "hafta": "Yarı Final",
+  "kaynak": "fotmob",
+  "kanal": "ATV",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ },
+ "2026-ziraat-turkiye-kupasi-son-16-turu-fenerbahce-kocaelispor@fb-takvim": {
+  "ev": "Fenerbahçe",
+  "deplasman": "Kocaelispor",
+  "baslangic": "2027-01-13T20:30",
+  "organizasyon": "Ziraat Türkiye Kupası",
+  "hafta": "Son 16 Turu",
+  "kaynak": "kupa",
+  "kanal": "",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ },
+ "2026-trendyol-super-lig-fenerbahce-amed-sf@fb-takvim": {
+  "ev": "Fenerbahçe",
+  "deplasman": "Amed SF",
+  "baslangic": "2027-01-16T19:00",
+  "organizasyon": "Trendyol Süper Lig",
+  "hafta": "17. Hafta",
+  "kaynak": "lig",
+  "kanal": "beIN SPORTS 1",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ },
+ "2026-uefa-sampiyonlar-ligi-7-hafta-fenerbahce-villarreal@fb-takvim": {
+  "ev": "Fenerbahçe",
+  "deplasman": "Villarreal",
+  "baslangic": "2027-01-20T20:45",
+  "organizasyon": "UEFA Şampiyonlar Ligi",
+  "hafta": "7. Hafta",
+  "kaynak": "fotmob",
+  "kanal": "TRT 1",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ },
+ "2026-trendyol-super-lig-fenerbahce-genclerbirligi@fb-takvim": {
+  "ev": "Fenerbahçe",
+  "deplasman": "Gençlerbirliği",
+  "baslangic": "2027-01-23T19:00",
+  "organizasyon": "Trendyol Süper Lig",
+  "hafta": "18. Hafta",
+  "kaynak": "lig",
+  "kanal": "beIN SPORTS 1",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ },
+ "2026-uefa-sampiyonlar-ligi-8-hafta-atletico-madrid-fenerbahce@fb-takvim": {
+  "ev": "Atlético Madrid",
+  "deplasman": "Fenerbahçe",
+  "baslangic": "2027-01-27T23:00",
+  "organizasyon": "UEFA Şampiyonlar Ligi",
+  "hafta": "8. Hafta",
+  "kaynak": "fotmob",
+  "kanal": "TRT 1",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ },
+ "2026-trendyol-super-lig-konyaspor-fenerbahce@fb-takvim": {
+  "ev": "Konyaspor",
+  "deplasman": "Fenerbahçe",
+  "baslangic": "2027-01-31T16:00",
+  "organizasyon": "Trendyol Süper Lig",
+  "hafta": "19. Hafta",
+  "kaynak": "lig",
+  "kanal": "beIN SPORTS 1",
+  "seq": 0,
+  "degisti": "20270101T082848Z"
+ }
+}

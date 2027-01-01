@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenerbahçe maç takvimi</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
+a.abone { display: inline-block; padding: .7rem 1.1rem; border-radius: .5rem; background: #163962; color: #fff; text-decoration: none; }
+code { word-break: break-all; }
+ul { list-style: none; padding: 0; margin-top: 1.5rem; }
+li { padding: .7rem 0; border-top: 1px solid #8884; }
+li b { display: block; }
+</style>
+<h1>Fenerbahçe maç takvimi</h1>
+<p><a class="abone" id="abone" href="fenerbahce.ics">Takvime abone ol</a></p>
+<p>Android'de ICSx⁵, iPhone'da Takvim açılır. Adres: <code id="adres"></code></p>
+<ul>
+{{SATIRLAR}}
+</ul>
+<p>Yalnızca saati açıklanmış maçlar listelenir. Son kontrol: {{ZAMAN}}</p>
+<script>
+const u = new URL("fenerbahce.ics", location.href);
+document.getElementById("adres").textContent = u.href;
+document.getElementById("abone").href = u.href.replace(/^https?:/, /Android/.test(navigator.userAgent) ? "webcals:" : "webcal:");
+</script>
+</html>

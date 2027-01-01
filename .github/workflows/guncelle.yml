@@ -1,0 +1,59 @@
+name: Takvimi güncelle
+
+on:
+  schedule:
+    - cron: "23 3,9,15,21 * * *" # 06:23, 12:23, 18:23, 00:23 (Türkiye)
+  push:
+    branches: [main]
+    paths-ignore: ["data/maclar.json", "data/son_kontrol.txt", "README.md"]
+  workflow_dispatch:
+    inputs:
+      zorla:
+        description: "Toplu kayıp korumasını bu sefer atla"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: takvim
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m unittest discover -s tests
+      - name: Kaynakları oku
+        id: oku
+        continue-on-error: true
+        run: python3 guncelle.py ${{ inputs.zorla && '--zorla' || '' }}
+      - name: Değişikliği kaydet
+        run: |
+          git add data
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Fikstür güncellendi"
+          git push
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: yayin
+        uses: actions/deploy-pages@v5
+      - name: 60 gün hareketsizlik sayacını sıfırla
+        continue-on-error: true
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/guncelle.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Kaynak sorunu varsa işi başarısız say (GitHub e-posta gönderir)
+        if: steps.oku.outcome == 'failure'
+        run: exit 1
